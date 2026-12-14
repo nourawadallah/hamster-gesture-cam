@@ -1,6 +1,10 @@
 # Hamster Gesture Cam
 
-Real-time gesture detection that triggers hamster reaction images using your webcam, built with [MediaPipe](https://mediapipe.dev/) and [OpenCV](https://opencv.org/).
+![Python](https://img.shields.io/badge/Python-3.8+-blue?logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-green?logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-Gesture%20Detection-orange)
+
+Real-time gesture detection that triggers hamster reaction images using your webcam XD
 
 <p align="center">
   <img src="pics/two.jpg" width="400">
