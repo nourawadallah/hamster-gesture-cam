@@ -3,8 +3,8 @@
 Real-time gesture detection that triggers hamster reaction images using your webcam, built with [MediaPipe](https://mediapipe.dev/) and [OpenCV](https://opencv.org/).
 
 <p align="center">
-  <img src="pics/two.jpg" width="300" style="margin-right: 15px;">
-  <img src="pics/ok.jpg" width="300">
+  <img src="pics/two.jpg" width="350" height="350" style="object-fit: cover;">
+  <img src="pics/ok.jpg" width="350" height="350" style="object-fit: cover;">
 </p>
 
 ---  
