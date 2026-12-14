@@ -19,7 +19,7 @@ Show your webcam a gesture and watch the hamster react!
 ## How to Run
 
 ```bash
-git clone https://github.com/nnourue/hamster-gesture-cam.git
+git clone https://github.com/nourawadallah/hamster-gesture-cam.git
 cd hamster-gesture-cam
 pip install opencv-python mediapipe==0.10.10 numpy
 python cam.py
