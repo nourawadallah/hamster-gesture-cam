@@ -4,7 +4,7 @@ Real-time gesture detection that triggers hamster reaction images using your web
 
 <p align="center">
   <img src="pics/two.jpg" width="350" height="350" style="object-fit: cover;">
-  <img src="pics/ok.jpg" width="350" height="350" style="object-fit: cover;">
+  <img src="pics/index.jpg" width="350" height="350" style="object-fit: cover;">
 </p>
 
 ---  
